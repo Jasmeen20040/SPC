@@ -1,3 +1,4 @@
+// implement sum of first n integers
 #include <stdio.h>
 
 int main(void) {
